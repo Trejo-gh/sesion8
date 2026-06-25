@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tu mejor opción en tecnología | TechStore</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- CONTENEDOR MAESTRO (GRID 3 FILAS) -->
+    <div class="contenedor-principal">
+        <!-- FILA 1: HEADER (FLEX: logo izquierda, menú derecha) -->
+        <header>
+            <div class="logo-area">
+                <img src="img/tecnologia.png" alt="logo compañia" />
+                <h1>TechStore</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li>Productos</li>
+                    <li>Categorias</li>
+                    <li>Ordenar</li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- FILA 2: CONTENIDO PRINCIPAL (HERO + CATÁLOGO) -->
+        <main>
+            <!-- Sección Hero (ocupa todo el ancho) -->
+            <section style="grid-column: 1 / -1;">
+                <div id="hero">
+                    <h1>Ofertas Especiales</h1>
+                    <p>Mira las mejores ofertas para nuestros nuevos usuarios</p>
+                    <button class="btn-primary">Ver ofertas</button>
+                </div>
+            </section>
+
+            <!-- Tarjeta 1 -->
+            <article class="tarjeta">
+                <img src="img/mousegamer.png" alt="mouse" class="foto-producto" />
+                <div>
+                    <h3>Mouse Gamer</h3>
+                    <p class="descripcion-producto">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste sit eum a expedita.
+                    </p>
+                    <p class="precio">$39.99</p>
+                    <button>Ver Producto</button>
+                </div>
+            </article>
+
+            <!-- Tarjeta 2 -->
+            <article class="tarjeta">
+                <img src="img/tecladogamer.png" alt="teclado" class="foto-producto" />
+                <div>
+                    <h3>Teclado Gamer</h3>
+                    <p class="descripcion-producto">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, explicabo non laboriosam.
+                    </p>
+                    <p class="precio">$59.90</p>
+                    <button>Ver Producto</button>
+                </div>
+            </article>
+
+            <!-- Tarjeta 3 -->
+            <article class="tarjeta">
+                <img src="img/monitorgamer.png" alt="monitor" class="foto-producto" />
+                <div>
+                    <h3>Monitor Gamer</h3>
+                    <p class="descripcion-producto">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi commodi aliquam molestiae.
+                    </p>
+                    <p class="precio">$189.00</p>
+                    <button>Ver Producto</button>
+                </div>
+            </article>
+        </main>
+
+        <!-- FILA 3: FOOTER -->
+        <footer>
+            <p>&copy; TechStore. Todos los derechos reservados</p>
+        </footer>
+    </div>
+</body>
+</html>
