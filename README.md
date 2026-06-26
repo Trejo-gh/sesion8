@@ -1,0 +1,5 @@
+¿Cuál fue el prompt exacto que mejores resultados te dio?
+    Tengo este codigo html de una tienda de tecnologia, con menu de navegacion, seccion hero, 3 tarjetas de productos y su footer. crea el CSS base para esta pagina de e-commerce, usa CSS Grid para organizer el catalogo de los 3 productos para que sea responsive, de forma que sean tarjetas. Diseña botones atractivos con color fuerte y efecto hover. Usa una paleta de colores minimalista y moderna, asegurando un contraste AAA para la lectura de los precios.
+
+¿Qué principio de usabilidad (UX) consideraste para diseñar los botones de "Añadir al carrito"?
+    Consideré que debian tener un collor que resalte y también tomé en cuenta el feedback claro, es decir que el boton responda con un efecto para llamar la atención y que el usuario note su presencia 
